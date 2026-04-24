@@ -1,45 +1,27 @@
+*,*::before,*::after{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+
+:root{
+  --bg:         #1a1a1e;
+  --sidebar-bg: #0d0d10;
+  --card-bg:    #1f1f25;
+  --border:     #2a2a32;
+  --text:       #f0f0f5;
+  --muted:      #8888aa;
+  --hint:       #55556a;
+  --green:      #00e676;
+  --blue:       #297fff;
+  --orange:     #ff9100;
+}
+
 body{
-  background-color: rgb(65, 62, 62);
-  color:aliceblue;
-  font-family: "Inter", "Satoshi", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  overflow: hidden;
 }
-.sidebar{
-  width:40vh;
-  height:100vh;
-  background-color: black;
-  line-height: 2.5;
-  display:flex;
-  flex-direction: column;
-  border-radius: 20px;
-  ;
-}
-.name{
-  margin-left: 10px;
-}
-.icon{
-  margin-left:20px
-}
-.logo{
-  font-weight: 700;
-}
-.logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 20px;
-}
-
-.logo h1 {
-  font-size: 28px;
-  font-weight: 800;
-  background-color: green; 
-  color: white;
-  width: 150px;
-  height: 50px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-
